@@ -1,67 +1,49 @@
 <div align="center">
 
-# 你好，我是 Mr.Wang 👋
+![横幅](https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:000000&height=240&section=header&text=Mr.Wang&fontSize=72&fontColor=00FF41&fontAlignY=42&desc=01010100%2001101000%2001100101%2000100000%2001001101%2001100001%2001110100%2001110010%2001101001%2001111000&descSize=15&descAlignY=64&animation=twinkling)
 
-### 热爱技术，专注于自动化与服务器运维
-
-**奥力给！**
-
-[![关注者](https://img.shields.io/github/followers/TheKing1991?label=%E5%85%B3%E6%B3%A8%E8%80%85&style=flat-square&logo=github)](https://github.com/TheKing1991)
-[![主页](https://img.shields.io/badge/GitHub-TheKing1991-181717?style=flat-square&logo=github)](https://github.com/TheKing1991)
+[![打字机](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=900&color=00FF41&center=true&vCenter=true&width=720&height=45&lines=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%98%AF+Mr.Wang;%E4%B8%93%E6%B3%A8+Python+%E8%87%AA%E5%8A%A8%E5%8C%96%E4%B8%8E+Linux+%E8%BF%90%E7%BB%B4;Docker+%E5%AE%B9%E5%99%A8%E5%8C%96%E9%83%A8%E7%BD%B2;%E7%BD%91%E7%BB%9C%E4%B8%8E%E6%9C%8D%E5%8A%A1%E5%99%A8%E8%BF%90%E7%BB%B4;%E5%A5%A5%E5%8A%9B%E7%BB%99%EF%BC%81)](https://github.com/TheKing1991)
 
 </div>
 
----
+```text
+$ whoami
+Mr.Wang
 
-## 🙋 关于我
+$ cat 简介.txt
+热爱技术，专注于自动化与服务器运维。
+喜欢把重复的工作写成脚本，让系统更稳定、流程更简单。
+奥力给！
+```
 
-- 🔭 目前专注于 **Python 自动化**、**Linux 服务器运维** 与 **容器化部署**
-- 🌱 持续学习云原生、网络服务与系统稳定性方面的知识
-- 🛠️ 喜欢把重复的工作写成脚本，让流程更简单、更可靠
-- 💬 欢迎交流 Python、Linux、Docker、网络与服务器运维相关话题
-- 📫 可以通过 GitHub 或 X（[@kinghui110](https://x.com/kinghui110)）联系我
+## 🟢 技能
 
-## 🧰 技能
+<div align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=00FF41)
+![Linux](https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=00FF41)
+![Docker](https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=00FF41)
+![Bash](https://img.shields.io/badge/Bash-000000?style=for-the-badge&logo=gnubash&logoColor=00FF41)
+![Nginx](https://img.shields.io/badge/Nginx-000000?style=for-the-badge&logo=nginx&logoColor=00FF41)
+![Git](https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=00FF41)
+
+</div>
 
 - **编程与脚本：** Python、Shell 脚本、自动化工具开发
 - **系统与运维：** Linux 系统管理、服务部署、日志排查与性能优化
 - **容器与部署：** Docker、Docker Compose、应用容器化
 - **网络与服务器：** 网络配置、反向代理、域名与服务器日常维护
 
-## 🛠️ 常用工具
-
-| 类别 | 工具 |
-| --- | --- |
-| 开发 | VS Code、Git、GitHub |
-| 运维 | SSH、systemd、Nginx |
-| 容器 | Docker、Docker Compose |
-| 系统 | Linux、Shell |
-
-## 📊 GitHub 统计
+## 🟢 统计
 
 <div align="center">
 
-![GitHub 统计](https://github-readme-stats.vercel.app/api?username=TheKing1991&show_icons=true&theme=tokyonight&hide_border=true&locale=cn)
+![GitHub 统计](https://github-readme-stats.vercel.app/api?username=TheKing1991&show_icons=true&theme=dark&bg_color=000000&title_color=00FF41&text_color=00FF41&icon_color=00FF41&border_color=00FF41&hide_border=false&locale=cn)
 
 </div>
 
-## 📌 精选项目
-
-- [aoligei1991](https://github.com/TheKing1991/aoligei1991)
-- [WarmaTap](https://github.com/TheKing1991/WarmaTap)
-- [MisakaF_Emby](https://github.com/TheKing1991/MisakaF_Emby)
-
----
-
 <div align="center">
 
-**保持好奇，持续学习。奥力给！** 🚀
+![页脚](https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:000000&height=120&section=footer&text=%E4%BF%9D%E6%8C%81%E5%A5%BD%E5%A5%87%EF%BC%8C%E6%8C%81%E7%BB%AD%E5%AD%A6%E4%B9%A0&fontSize=28&fontColor=00FF41&fontAlignY=55&animation=twinkling)
 
 </div>
