@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="matrix-rain.svg" width="100%" alt="代码雨" />
+<img src="https://raw.githubusercontent.com/TheKing1991/TheKing1991/f8e44b2/matrix-rain.svg" width="100%" alt="代码雨" />
 
 [![打字机](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=900&color=00FF41&center=true&vCenter=true&width=720&height=45&lines=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%98%AF+Mr.Wang;%E4%B8%93%E6%B3%A8+Python+%E8%87%AA%E5%8A%A8%E5%8C%96%E4%B8%8E+Linux+%E8%BF%90%E7%BB%B4;Docker+%E5%AE%B9%E5%99%A8%E5%8C%96%E9%83%A8%E7%BD%B2;%E7%BD%91%E7%BB%9C%E4%B8%8E%E6%9C%8D%E5%8A%A1%E5%99%A8%E8%BF%90%E7%BB%B4;%E5%A5%A5%E5%8A%9B%E7%BB%99%EF%BC%81)](https://github.com/TheKing1991)
 
